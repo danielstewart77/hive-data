@@ -1,3 +1,5 @@
+> **This repository is archived (29 November 2026) and read-only.** Its code now lives inside [hive-mind](https://github.com/danielstewart77/hive-mind), at [`modules/hive-data`](https://github.com/danielstewart77/hive-mind/tree/master/modules/hive-data). Make changes there; history, issues and pull requests here stay readable. To install the package on its own: `pip install "hive-data @ git+https://github.com/danielstewart77/hive-mind.git@master#subdirectory=modules/hive-data"` (or name a `hive-data-vX.Y.Z` release tag in place of `master`).
+
 # hive-data
 
 The one async data-access layer every hive service goes through.
